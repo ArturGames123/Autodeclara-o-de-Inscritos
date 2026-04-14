@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Verificação de Inscrição</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+  margin-top: 50px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-size: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Você é inscrito no canal?</h1>
+
+<button onclick="sim()">Sim</button>
+<button onclick="nao()">Não</button>
+
+<div id="resultado"></div>
+
+<script>
+function sim() {
+  document.getElementById("resultado").innerHTML = `
+    <p>Prove que você é inscrito 👇</p>
+    <a href="https://youtube.com/@imperioarturgamesmodsedbrcb?si=vRtUaG9UsrhI5sSq" target="_blank">
+      👉 Ir para o canal
+    </a>
+    <br><br>
+    <button onclick="liberar()">Já me inscrevi</button>
+  `;
+}
+
+function liberar() {
+  document.getElementById("resultado").innerHTML = `
+    <p>Acesso liberado ✅</p>
+    <a href="https://drive.google.com/drive/u/0/mobile/folders/1-36obiv9rUWWk0eIfdQAzmMWqIL-fWkf" target="_blank">
+      👉 Acessar conteúdo
+    </a>
+  `;
+}
+
+function nao() {
+  document.getElementById("resultado").innerHTML = `
+    <p style="color:red;">Acesso recusado ❌</p>
+  `;
+}
+</script>
+
+</body>
+</html>
